@@ -1,0 +1,12 @@
+{
+  "extends": "../../config/tsconfig.base.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"],
+      "@my-sdnui/common": ["../../packages/common/src"],
+      "@my-sdnui/common/*": ["../../packages/common/src/*"]
+    }
+  },
+  "include": ["src", "../../packages/common/src"]
+}
